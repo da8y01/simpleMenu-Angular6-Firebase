@@ -10,7 +10,8 @@ export const environment = {
     databaseURL: "Your Database URL",
     projectId: "Your Project ID",
     storageBucket: "Your Storage Bucket",
-    messagingSenderId: "Your Messaging Sender ID"
+    messagingSenderId: "Your Messaging Sender ID",
+    appId: "Your App ID"
   }
 };
 
